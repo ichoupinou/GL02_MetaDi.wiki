@@ -1,5 +1,5 @@
-# Guide de démarrage utilisateur - SRYEM
-Ce guide vous accompagnera dans l'utilisation du logiciel SRYEM (Sealand Republic Youth Education Ministry), conçu pour la gestion et la création d'examens au format GIFT.
+# Guide de démarrage utilisateur - Application de gestion et création d'examens
+Ce guide vous accompagnera dans l'utilisation du logiciel destiné au SRYEM (Sealand Republic Youth Education Ministry), conçu pour la gestion et la création d'examens au format GIFT.
 ## Table des matières
 
 [Présentation générale](https://github.com/ichoupinou/GL02_MetaDi/wiki/Guide-de-d%C3%A9marrage-utilisateur/_edit#pr%C3%A9sentation-g%C3%A9n%C3%A9rale)
@@ -13,25 +13,25 @@ Ce guide vous accompagnera dans l'utilisation du logiciel SRYEM (Sealand Republi
 [Bonnes pratiques et règles à respecter](https://github.com/ichoupinou/GL02_MetaDi/wiki/Guide-de-d%C3%A9marrage-utilisateur/_edit#bonnes-pratiques-et-r%C3%A8gles-%C3%A0-respecter)
 
 ## Présentation générale
-SRYEM est un outil en ligne de commande permettant aux enseignants de :
+Cet outil en ligne de commande permet aux enseignants de :
 
 * Rechercher et visualiser des questions dans la banque nationale
-* Composer des examens au format GIFT
-* Analyser la qualité et la composition des examens
+* Composer des examens au format GIFT à partir de ces questions
+* Analyser la composition des examens par la diversité des questions
 * Simuler la passation d'un test
 * Générer des fichiers VCard pour l'identification des enseignants
 
 ## Fonctionnalités principales
 ### 1. Recherche et visualisation de questions
 
-* Accédez à la banque nationale de questions certifiées
-* Recherchez par mots-clés ou catégories
-* Prévisualisez les questions avant sélection
+* Accédez à l'ensemble des questions de la banque nationale
+* Recherchez par mots-clés (dans les consignes ou les réponses possibles)
+* Prévisualisez les questions correspondant à la recherche afin de les sélectionner
 
 ### 2. Création d'examens
 
 * Sélectionnez et regroupez les questions choisies
-* Génération automatique du fichier GIFT
+* Génération du fichier GIFT
 * Vérification automatique des règles de conformité :
 
   * 15 à 20 questions par examen
@@ -51,13 +51,13 @@ SRYEM est un outil en ligne de commande permettant aux enseignants de :
   * Question ouverte
 
 
-* Comparez avec le profil moyen de la banque nationale
+* Comparez avec un autre examen ou le profil moyen de la banque nationale
 
 ### 4. Simulation de test
 
-* Interface de test côté étudiant
+* Interface de test qu'aurait un étudiant
 * Passation de l'examen en conditions réelles
-* Génération du bilan des réponses
+* Génération du bilan des réponses à la fin de l'examen
 
 ### 5. Gestion des informations enseignant
 
@@ -71,42 +71,49 @@ SRYEM est un outil en ligne de commande permettant aux enseignants de :
      cd chemin/vers/SRYEM
 
 ### 3 - Lancez le programme :
-     node main
+     node main.js
 
 
 ## Guide pas à pas des fonctionnalités
 ### Rechercher une question
 
-Dans le menu principal, sélectionnez "Rechercher questions"
-Entrez vos critères de recherche
-Utilisez les flèches pour naviguer dans les résultats
-Appuyez sur Entrée pour sélectionner une question
+Dans le menu principal, sélectionnez "1. Rechercher une question" en entrant le chiffre "1"
+Entrez le mot clé de recherche
+Visualisez les questions qui répondent à la recherche
+
+### Ajouter une question à l'examen en cours de création
+
+Dans le menu principal, sélectionnez "2. Ajouter une question à l'examen" en entrant le chiffre "2"
+Entrez l'ID de la question à rajouter et appuyez sur Entrée
 
 ### Créer un examen
 
-* Sélectionnez "Nouveau examen"
-* Recherchez et ajoutez des questions une par une
+* Sélectionnez "5. Créer un examen au format GIFT" en entrant le chiffre "5"
 * Le système vérifiera automatiquement :
 
   * Le nombre total de questions (15-20)
   * L'absence de doublons
 
 
-* Validez pour générer le fichier GIFT
-
-### Analyser un examen
-
-* Choisissez "Analyser examen"
-* Sélectionnez le fichier GIFT à analyser
-* Visualisez l'histogramme des types de questions
-* Option : comparez avec les statistiques nationales
+* Le fichier GIFT est généré
 
 ### Simuler un test
 
-* Sélectionnez "Simulation test"
-* Chargez le fichier d'examen
+* Sélectionnez "6. Simuler un test"
+* Sélectionnez le fichier GIFT dont on veut simuler le test
 * Répondez aux questions
+   * Entrez le numéro de la réponse lorsqu'il y a une réponse possible
+   * Entrez l'ensemble des numéros des réponses lorsque plusieurs réponses sont possibles, sans espaces
 * Consultez le bilan final
+
+
+### Analyser un examen
+
+* Choisissez "7. Visualisez le profil de l'examen"
+* Sélectionnez le fichier GIFT à analyser parmi ceux proposés
+* Visualisez l'histogramme des types de questions
+* Optionnel : comparez avec les statistiques nationales ou les statistiques d'un autre fichier GIFT, qu'il faudra également sélectionner
+
 
 ## Bonnes pratiques et règles à respecter
 
@@ -117,13 +124,6 @@ Appuyez sur Entrée pour sélectionner une question
 * Pas de questions en double
 
 
-### Format des questions
-
-* Respectez la syntaxe GIFT
-* Vérifiez la clarté des énoncés
-* Testez les réponses avant validation
-
-
 ### Informations de contact
 
 * Remplissez tous les champs obligatoires du VCard
@@ -131,4 +131,4 @@ Appuyez sur Entrée pour sélectionner une question
 
 
 
-### En cas de problème ou de question, contactez le support technique du SRYEM.Test 
+### En cas de problème ou de question, contactez le support technique du SRYEM
