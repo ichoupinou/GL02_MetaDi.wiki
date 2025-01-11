@@ -77,14 +77,14 @@ Cet outil en ligne de commande permet aux enseignants de :
 ## Guide pas à pas des fonctionnalités
 ### Rechercher une question
 
-Dans le menu principal, sélectionnez "1. Rechercher une question" en entrant le chiffre "1"
-Entrez le mot clé de recherche
-Visualisez les questions qui répondent à la recherche
+* Dans le menu principal, sélectionnez "1. Rechercher une question" en entrant le chiffre "1"
+* Entrez le mot clé de recherche
+* Visualisez les questions qui répondent à la recherche
 
 ### Ajouter une question à l'examen en cours de création
 
-Dans le menu principal, sélectionnez "2. Ajouter une question à l'examen" en entrant le chiffre "2"
-Entrez l'ID de la question à rajouter et appuyez sur Entrée
+* Dans le menu principal, sélectionnez "2. Ajouter une question à l'examen" en entrant le chiffre "2"
+* Entrez l'ID de la question à rajouter et appuyez sur Entrée
 
 ### Créer un examen
 
